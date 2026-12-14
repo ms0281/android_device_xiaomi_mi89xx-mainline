@@ -89,9 +89,8 @@ endif
 DEVICE_PACKAGE_OVERLAYS += \
     $(TARGET_DEVICE_PATH)/overlays/overlay
 
-# Properties
-PRODUCT_VENDOR_PROPERTIES += \
-    vendor.remoteproc.4080000_remoteproc.ignore=1
+# Radio
+TARGET_RADIO_HAL := mm-radio
 
 # SoC
 TARGET_QCOM_SOC_FAMILY := msm8953
