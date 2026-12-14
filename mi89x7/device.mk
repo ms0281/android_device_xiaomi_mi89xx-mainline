@@ -62,9 +62,8 @@ DEVICE_PACKAGE_OVERLAYS += \
 PRODUCT_PACKAGES += \
     AodDefaultOnOverlay
 
-# Properties
-PRODUCT_VENDOR_PROPERTIES += \
-    vendor.remoteproc.4080000_remoteproc.ignore=1
+# Radio
+TARGET_RADIO_HAL := mm-radio
 
 # SoC
 TARGET_QCOM_SOC_FAMILY := msm8937
