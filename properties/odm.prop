@@ -2,5 +2,5 @@
 vendor.camera.default_internal=true
 
 # Radio
-persist.radio.multisim.config=dsds
-ro.telephony.default_network=22,22
+persist.radio.multisim.config=ssss
+ro.telephony.default_network=22
